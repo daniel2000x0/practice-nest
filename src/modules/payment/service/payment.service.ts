@@ -1,15 +1,15 @@
 import { Injectable } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
-import { Payment } from './entities/payment.entity';
-import { StripeService } from './stripe.service';
-import { CreatePaymentDto } from './dto/create-payment.dto';
-import { UpdatePaymentDto } from './dto/update-payment.dto';
-import { OrdersService } from '../orders/service/orders.service';
 
-import { OrderStatus } from '../orders/enum/order.enum';
-import { UpdateOrderDto } from '../orders/dto/update-order.dto';
-import { UpdateOrderStatusDto } from './dto/dto-update.dto';
+import { UpdateOrderStatusDto } from '../dto/dto-update.dto';
+import { CreatePaymentDto } from '../dto/create-payment.dto';
+import { StripeService } from './stripe.service';
+import { OrdersService } from '../../orders/service/orders.service';
+import { Payment } from '../entities/payment.entity';
+import { OrderStatus } from '../../orders/enum/order.enum';
+import { UpdatePaymentDto } from '../dto/update-payment.dto';
+
 
 @Injectable()
 export class PaymentService {

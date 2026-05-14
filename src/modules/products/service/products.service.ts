@@ -15,7 +15,32 @@ export class ProductsService {
     private readonly productRepository: Repository<Product>,
   ) {}
   async create(createProductDto: CreateProductDto) {
-    const createdproduc: Product = this.productRepository.create(createProductDto);
+   
+    const createdproduc: Product = this.productRepository.create({
+      sku: createProductDto.sku,
+
+      name: createProductDto.name,
+
+      price: createProductDto.price,
+
+      discount: createProductDto.discount || 0,
+
+      quantity: createProductDto.quantity || 1,
+
+      description: createProductDto.description,
+
+      manufacture: {
+         id: createProductDto.manufacture_id,
+      },
+
+      category: {
+         id: createProductDto.category_id,
+      },
+
+      user: {
+         id: createProductDto.user_id,
+      },
+    });
 
     // Guardar en la base de datos
     return await this.productRepository.save(createdproduc);

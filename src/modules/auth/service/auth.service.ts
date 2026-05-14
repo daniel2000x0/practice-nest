@@ -8,7 +8,7 @@ import {
 import { JwtService } from '@nestjs/jwt';
 import { compare } from 'bcrypt';
 import { UsersService } from '../../users/services/users.service';
-import { CustomerService } from '../../customer/customer.service';
+import { CustomerService } from '../../customer/service/customer.service';
 import { RolesService } from '../../roles/roles.service';
 import { ConfigService } from '@nestjs/config';
 import { AuthEntityMapper } from '../mappers/auth-entity.mapper';
@@ -22,7 +22,7 @@ import { CreateCustomerDto } from '../../customer/dto/create-customer.dto';
 
 import * as bcrypt from 'bcrypt';
 import { EmailTokenVerification } from '../interfaces/email-token-verificarin.interface';
-import { MailService } from '../../mail/mail.service';
+import { MailService } from '../../mail/service/mail.service';
 import { DataSource } from 'typeorm';
 import { UpdateCustomerDto } from '../../customer/dto/update-customer.dto';
 

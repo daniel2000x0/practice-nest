@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
 
-import { ProductsController } from './products.controller';
+import { ProductsController } from './controller/products.controller';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { Manufacture } from '../manufactures/entities/manufactures.entity';
 

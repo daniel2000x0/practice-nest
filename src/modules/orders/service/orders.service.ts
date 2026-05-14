@@ -5,10 +5,10 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Order } from '../entities/order.entity';
 import { DataSource, Repository } from 'typeorm';
 import { OrderDetail } from '../../orders-details/entities/orders-detail.entity';
-import { InvoicingService } from '../../invoicing/invoicing.service';
+import { InvoicingService } from '../../invoicing/service/invoicing.service';
 import { InvoiceData } from '../../invoicing/interfaces/invoice.interface';
 import { IVA } from '../../../constants/constants.global';
-import { CustomerService } from '../../customer/customer.service';
+import { CustomerService } from '../../customer/service/customer.service';
 import { ProductsService } from '../../products/service/products.service';
 
 @Injectable()

@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { CreateUsersRoleDto } from './dto/create-users-role.dto';
-import { UpdateUsersRoleDto } from './dto/update-users-role.dto';
+import { CreateUsersRoleDto } from '../dto/create-users-role.dto';
+import { UpdateUsersRoleDto } from '../dto/update-users-role.dto';
 
 @Injectable()
 export class UsersRolesService {

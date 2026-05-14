@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import { render } from '@react-email/render';
 import * as nodemailer from 'nodemailer';
-import Email from '../../emails/welcome.email';
+import Email from '../../../emails/welcome.email';
 interface  EmailConfig {
     email: string;
   subject: string;

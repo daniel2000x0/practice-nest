@@ -1,11 +1,11 @@
 import { Injectable } from '@nestjs/common';
-import { CreateShoppingCartDto } from './dto/create-shopping-cart.dto';
-import { UpdateShoppingCartDto } from './dto/update-shopping-cart.dto';
+import { CreateShoppingCartDto } from '../dto/create-shopping-cart.dto';
+import { UpdateShoppingCartDto } from '../dto/update-shopping-cart.dto';
 import { InjectRepository } from '@nestjs/typeorm';
-import { ShoppingCart } from './entities/shopping-cart.entity';
+import { ShoppingCart } from '../entities/shopping-cart.entity';
 import { Repository } from 'typeorm';
 import { DataSource } from 'typeorm';
-import { ShoppingCartItem } from './entities/shopping-cart-item.entity';
+import { ShoppingCartItem } from '../entities/shopping-cart-item.entity';
 
 @Injectable()
 export class ShoppingCartService {

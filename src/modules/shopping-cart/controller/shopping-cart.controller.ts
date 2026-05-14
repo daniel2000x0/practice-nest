@@ -1,10 +1,10 @@
 import { Controller, Get, Post, Body, Patch, Param, Delete } from '@nestjs/common';
-import { ShoppingCartService } from './shopping-cart.service';
-import { CreateShoppingCartDto } from './dto/create-shopping-cart.dto';
-import { UpdateShoppingCartDto } from './dto/update-shopping-cart.dto';
+import { ShoppingCartService } from '../service/shopping-cart.service';
+import { CreateShoppingCartDto } from '../dto/create-shopping-cart.dto';
+import { UpdateShoppingCartDto } from '../dto/update-shopping-cart.dto';
 import { ApiBody, ApiResponse } from '@nestjs/swagger';
-import { Roles } from '../../common/decorators/roles.decorator';
-import { RoleEnum } from '../../common/enums/rol.enum';
+import { Roles } from '../../../common/decorators/roles.decorator';
+import { RoleEnum } from '../../../common/enums/rol.enum';
 
 @Controller('shopping-cart')
 export class ShoppingCartController {

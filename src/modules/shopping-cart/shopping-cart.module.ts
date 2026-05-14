@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
-import { ShoppingCartService } from './shopping-cart.service';
-import { ShoppingCartController } from './shopping-cart.controller';
+import { ShoppingCartService } from './service/shopping-cart.service';
+import { ShoppingCartController } from './controller/shopping-cart.controller';
 import { ShoppingCart } from './entities/shopping-cart.entity';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { ShoppingCartItem } from './entities/shopping-cart-item.entity';

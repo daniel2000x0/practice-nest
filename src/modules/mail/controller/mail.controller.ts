@@ -1,8 +1,10 @@
 import { Body, Controller, Post } from '@nestjs/common';
-import { MailService } from './mail.service';
-import Email from '../../emails/invoice.email';
+
 import { ApiBody, ApiResponse } from '@nestjs/swagger';
-import { SendEmailDto } from './dto/SendEmail.dto';
+import { SendEmailDto } from '../dto/SendEmail.dto';
+import { MailService } from '../service/mail.service';
+import Email from '../../../emails/welcome.email';
+
 
 @Controller('mail')
 export class MailController {
@@ -15,7 +17,11 @@ export class MailController {
     async getEmail( @Body() sendeEmailDto: SendEmailDto): Promise<string>{
         await this.mailService.sendEmail({
       ...sendeEmailDto,
-      template: Email({ url: 'http://example.com' }),
+      template: Email({
+  url: 'http://example.com',
+  appname: 'Ecommerce App',
+  email: sendeEmailDto.email,
+}),
     });
 
     return 'Email sent successfully';

@@ -1,12 +1,12 @@
 import { Injectable } from '@nestjs/common';
 ;
-import { UpdateInvoicingDto } from './dto/update-invoicing.dto';
+import { UpdateInvoicingDto } from '../dto/update-invoicing.dto';
 import * as puppeteer from 'puppeteer';
 import * as fs from 'fs';
-import Invoice from './templates/invoice.template';
-import { CreateInvoiceDto } from './dto/create-invoicing.dto';
-import { InvoiceData } from './interfaces/invoice.interface';
-import { PDF_OUTPUT_PATH } from '../../constants/constants.global';
+import Invoice from '../templates/invoice.template';
+import { CreateInvoiceDto } from '../dto/create-invoicing.dto';
+import { InvoiceData } from '../interfaces/invoice.interface';
+import { PDF_OUTPUT_PATH } from '../../../constants/constants.global';
 @Injectable()
 export class InvoicingService {
   create(createInvoicingDto: CreateInvoiceDto) {
